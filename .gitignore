@@ -1,0 +1,25 @@
+# Dependencias y builds
+node_modules/
+dist/
+dev-dist/
+coverage/
+*.tsbuildinfo
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Copias de seguridad personales: NUNCA al repositorio
+gymtrack-backup*.json
+gymtrack-*.csv
+backups/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/settings.local.json
